@@ -1,0 +1,64 @@
+{
+  "domain": "https://biskopen.se",
+  "retrieved": "2026-12-17",
+  "assets": [
+    {
+      "url": "https://biskopen.se/wp-content/uploads/2024/01/cropped-cropped-cropped-kung2426_1-4.jpg",
+      "role": "hero",
+      "alt": "Biskopens fastigheter",
+      "file": "00-hero.webp",
+      "key": "biskopen"
+    },
+    {
+      "url": "https://biskopen.se/wp-content/uploads/2018/03/Biskop-hus-dark-153x300.png",
+      "role": "photo",
+      "alt": "Fastighet ur Biskopens bestånd",
+      "file": "01-photo.webp",
+      "key": "biskopen"
+    },
+    {
+      "url": "https://biskopen.se/wp-content/uploads/2018/03/Biskop-hus-dark.png",
+      "role": "photo",
+      "alt": "Fastighet ur Biskopens bestånd",
+      "file": "02-photo.webp",
+      "key": "biskopen"
+    },
+    {
+      "url": "http://biskopen.se/wp-content/uploads/2020/10/IMG_8802-scaled.jpg",
+      "role": "photo",
+      "alt": "Fastighet ur Biskopens bestånd",
+      "file": "03-photo.webp",
+      "key": "biskopen"
+    },
+    {
+      "url": "http://biskopen.se/wp-content/uploads/2020/10/IMG_3154-1-scaled.jpg",
+      "role": "photo",
+      "alt": "Fastighet ur Biskopens bestånd",
+      "file": "04-photo.webp",
+      "key": "biskopen"
+    },
+    {
+      "url": "https://biskopen.se/wp-content/uploads/2020/10/IMG_6041-768x1024.jpg",
+      "role": "photo",
+      "alt": "Fastighet ur Biskopens bestånd",
+      "file": "05-photo.webp",
+      "key": "biskopen"
+    },
+    {
+      "url": "http://biskopen.se/wp-content/uploads/2020/10/IMG_6420-scaled.jpg",
+      "role": "photo",
+      "alt": "Fastighet ur Biskopens bestånd",
+      "file": "06-photo.webp",
+      "key": "biskopen"
+    }
+  ],
+  "rating": [
+    3.2,
+    30,
+    "ChIJ-W-g63W2U0YRY1zJM-EPD-A"
+  ],
+  "trustpilot": null,
+  "reco": null,
+  "quotes_source": null,
+  "video": null
+}
